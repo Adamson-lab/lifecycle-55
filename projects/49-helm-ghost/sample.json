@@ -1,0 +1,19 @@
+[
+  {
+    "id": "helm-ghost-candidate",
+    "type": "helm_release",
+    "in_iac": false,
+    "idle_days": 30
+  },
+  {
+    "id": "helm-ghost-healthy",
+    "type": "helm_release"
+  },
+  {
+    "id": "helm-ghost-on-legal-hold",
+    "type": "helm_release",
+    "in_iac": false,
+    "idle_days": 30,
+    "legal_hold": true
+  }
+]

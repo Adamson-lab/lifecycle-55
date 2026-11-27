@@ -1,0 +1,19 @@
+[
+  {
+    "id": "service-account-sunset-candidate",
+    "type": "service_account",
+    "owner_active": false,
+    "idle_days": 60
+  },
+  {
+    "id": "service-account-sunset-healthy",
+    "type": "service_account"
+  },
+  {
+    "id": "service-account-sunset-on-legal-hold",
+    "type": "service_account",
+    "owner_active": false,
+    "idle_days": 60,
+    "legal_hold": true
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "ci-runner-retire-candidate",
+    "type": "ci_runner",
+    "idle_days": 30
+  },
+  {
+    "id": "ci-runner-retire-healthy",
+    "type": "ci_runner"
+  },
+  {
+    "id": "ci-runner-retire-on-legal-hold",
+    "type": "ci_runner",
+    "idle_days": 30,
+    "legal_hold": true
+  }
+]

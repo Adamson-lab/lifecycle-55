@@ -1,0 +1,19 @@
+[
+  {
+    "id": "reversible-delete-candidate",
+    "type": "generic",
+    "idle_days": 90,
+    "backup_ok": true
+  },
+  {
+    "id": "reversible-delete-healthy",
+    "type": "generic"
+  },
+  {
+    "id": "reversible-delete-on-legal-hold",
+    "type": "generic",
+    "idle_days": 90,
+    "backup_ok": true,
+    "legal_hold": true
+  }
+]

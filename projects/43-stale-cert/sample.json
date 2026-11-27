@@ -1,0 +1,17 @@
+[
+  {
+    "id": "stale-cert-candidate",
+    "type": "cert",
+    "cert_days_left": 0
+  },
+  {
+    "id": "stale-cert-healthy",
+    "type": "cert"
+  },
+  {
+    "id": "stale-cert-on-legal-hold",
+    "type": "cert",
+    "cert_days_left": 0,
+    "legal_hold": true
+  }
+]

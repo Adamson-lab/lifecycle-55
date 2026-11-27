@@ -1,0 +1,19 @@
+[
+  {
+    "id": "program-closeout-candidate",
+    "type": "program_asset",
+    "project_state": "closed",
+    "idle_days": 30
+  },
+  {
+    "id": "program-closeout-healthy",
+    "type": "program_asset"
+  },
+  {
+    "id": "program-closeout-on-legal-hold",
+    "type": "program_asset",
+    "project_state": "closed",
+    "idle_days": 30,
+    "legal_hold": true
+  }
+]

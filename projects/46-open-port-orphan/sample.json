@@ -1,0 +1,19 @@
+[
+  {
+    "id": "open-port-orphan-candidate",
+    "type": "security_group",
+    "public": true,
+    "ref_count": 0
+  },
+  {
+    "id": "open-port-orphan-healthy",
+    "type": "security_group"
+  },
+  {
+    "id": "open-port-orphan-on-legal-hold",
+    "type": "security_group",
+    "public": true,
+    "ref_count": 0,
+    "legal_hold": true
+  }
+]

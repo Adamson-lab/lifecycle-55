@@ -1,0 +1,19 @@
+[
+  {
+    "id": "four-eyes-candidate",
+    "type": "generic",
+    "env": "prod",
+    "idle_days": 120
+  },
+  {
+    "id": "four-eyes-healthy",
+    "type": "generic"
+  },
+  {
+    "id": "four-eyes-on-legal-hold",
+    "type": "generic",
+    "env": "prod",
+    "idle_days": 120,
+    "legal_hold": true
+  }
+]

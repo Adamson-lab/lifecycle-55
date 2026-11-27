@@ -1,0 +1,19 @@
+[
+  {
+    "id": "sox-evidence-pack-candidate",
+    "type": "generic",
+    "data_class": "financial",
+    "idle_days": 90
+  },
+  {
+    "id": "sox-evidence-pack-healthy",
+    "type": "generic"
+  },
+  {
+    "id": "sox-evidence-pack-on-legal-hold",
+    "type": "generic",
+    "data_class": "financial",
+    "idle_days": 90,
+    "legal_hold": true
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "nat-waste-candidate",
+    "type": "nat_gateway",
+    "req_30d": 0
+  },
+  {
+    "id": "nat-waste-healthy",
+    "type": "nat_gateway"
+  },
+  {
+    "id": "nat-waste-on-legal-hold",
+    "type": "nat_gateway",
+    "req_30d": 0,
+    "legal_hold": true
+  }
+]

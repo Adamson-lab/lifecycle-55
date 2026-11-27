@@ -1,0 +1,18 @@
+[
+  {
+    "id": "legal-hold-guard-candidate",
+    "type": "generic",
+    "legal_hold": true,
+    "idle_days": 90
+  },
+  {
+    "id": "legal-hold-guard-healthy",
+    "type": "generic"
+  },
+  {
+    "id": "legal-hold-guard-on-legal-hold",
+    "type": "generic",
+    "legal_hold": true,
+    "idle_days": 90
+  }
+]

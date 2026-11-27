@@ -1,0 +1,17 @@
+[
+  {
+    "id": "batch-job-retire-candidate",
+    "type": "batch_job",
+    "idle_days": 365
+  },
+  {
+    "id": "batch-job-retire-healthy",
+    "type": "batch_job"
+  },
+  {
+    "id": "batch-job-retire-on-legal-hold",
+    "type": "batch_job",
+    "idle_days": 365,
+    "legal_hold": true
+  }
+]

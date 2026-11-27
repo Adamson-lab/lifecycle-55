@@ -1,0 +1,19 @@
+[
+  {
+    "id": "zombie-compute-candidate",
+    "type": "vm",
+    "cpu_p95": 3,
+    "idle_days": 14
+  },
+  {
+    "id": "zombie-compute-healthy",
+    "type": "vm"
+  },
+  {
+    "id": "zombie-compute-on-legal-hold",
+    "type": "vm",
+    "cpu_p95": 3,
+    "idle_days": 14,
+    "legal_hold": true
+  }
+]

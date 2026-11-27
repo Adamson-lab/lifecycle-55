@@ -1,0 +1,19 @@
+[
+  {
+    "id": "blast-radius-candidate",
+    "type": "generic",
+    "ref_count": 10,
+    "idle_days": 90
+  },
+  {
+    "id": "blast-radius-healthy",
+    "type": "generic"
+  },
+  {
+    "id": "blast-radius-on-legal-hold",
+    "type": "generic",
+    "ref_count": 10,
+    "idle_days": 90,
+    "legal_hold": true
+  }
+]

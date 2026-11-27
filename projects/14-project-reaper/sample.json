@@ -1,0 +1,17 @@
+[
+  {
+    "id": "project-reaper-candidate",
+    "type": "generic",
+    "project_state": "closed"
+  },
+  {
+    "id": "project-reaper-healthy",
+    "type": "generic"
+  },
+  {
+    "id": "project-reaper-on-legal-hold",
+    "type": "generic",
+    "project_state": "closed",
+    "legal_hold": true
+  }
+]

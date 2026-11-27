@@ -1,0 +1,17 @@
+[
+  {
+    "id": "team-dissolver-candidate",
+    "type": "generic",
+    "team_active": false
+  },
+  {
+    "id": "team-dissolver-healthy",
+    "type": "generic"
+  },
+  {
+    "id": "team-dissolver-on-legal-hold",
+    "type": "generic",
+    "team_active": false,
+    "legal_hold": true
+  }
+]

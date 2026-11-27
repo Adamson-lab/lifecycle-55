@@ -1,0 +1,19 @@
+[
+  {
+    "id": "disposal-certificate-candidate",
+    "type": "generic",
+    "retention_expired": true,
+    "disposal_cert": false
+  },
+  {
+    "id": "disposal-certificate-healthy",
+    "type": "generic"
+  },
+  {
+    "id": "disposal-certificate-on-legal-hold",
+    "type": "generic",
+    "retention_expired": true,
+    "disposal_cert": false,
+    "legal_hold": true
+  }
+]

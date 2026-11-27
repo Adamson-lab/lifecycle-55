@@ -1,0 +1,19 @@
+[
+  {
+    "id": "rollback-vault-candidate",
+    "type": "generic",
+    "backup_ok": false,
+    "idle_days": 90
+  },
+  {
+    "id": "rollback-vault-healthy",
+    "type": "generic"
+  },
+  {
+    "id": "rollback-vault-on-legal-hold",
+    "type": "generic",
+    "backup_ok": false,
+    "idle_days": 90,
+    "legal_hold": true
+  }
+]

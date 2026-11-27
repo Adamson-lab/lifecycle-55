@@ -1,0 +1,17 @@
+[
+  {
+    "id": "key-graveyard-candidate",
+    "type": "access_key",
+    "idle_days": 90
+  },
+  {
+    "id": "key-graveyard-healthy",
+    "type": "access_key"
+  },
+  {
+    "id": "key-graveyard-on-legal-hold",
+    "type": "access_key",
+    "idle_days": 90,
+    "legal_hold": true
+  }
+]

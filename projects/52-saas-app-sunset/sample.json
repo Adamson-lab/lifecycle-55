@@ -1,0 +1,17 @@
+[
+  {
+    "id": "saas-app-sunset-candidate",
+    "type": "saas_app",
+    "idle_days": 90
+  },
+  {
+    "id": "saas-app-sunset-healthy",
+    "type": "saas_app"
+  },
+  {
+    "id": "saas-app-sunset-on-legal-hold",
+    "type": "saas_app",
+    "idle_days": 90,
+    "legal_hold": true
+  }
+]

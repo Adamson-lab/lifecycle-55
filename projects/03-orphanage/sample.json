@@ -1,0 +1,19 @@
+[
+  {
+    "id": "orphanage-candidate",
+    "type": "generic",
+    "owner_active": false,
+    "idle_days": 30
+  },
+  {
+    "id": "orphanage-healthy",
+    "type": "generic"
+  },
+  {
+    "id": "orphanage-on-legal-hold",
+    "type": "generic",
+    "owner_active": false,
+    "idle_days": 30,
+    "legal_hold": true
+  }
+]

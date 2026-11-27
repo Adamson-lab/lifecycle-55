@@ -1,0 +1,17 @@
+[
+  {
+    "id": "license-reclaim-candidate",
+    "type": "saas_license",
+    "unused_pct": 40
+  },
+  {
+    "id": "license-reclaim-healthy",
+    "type": "saas_license"
+  },
+  {
+    "id": "license-reclaim-on-legal-hold",
+    "type": "saas_license",
+    "unused_pct": 40,
+    "legal_hold": true
+  }
+]

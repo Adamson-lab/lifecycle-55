@@ -1,0 +1,19 @@
+[
+  {
+    "id": "scream-test-candidate",
+    "type": "generic",
+    "idle_days": 60,
+    "ref_count": 0
+  },
+  {
+    "id": "scream-test-healthy",
+    "type": "generic"
+  },
+  {
+    "id": "scream-test-on-legal-hold",
+    "type": "generic",
+    "idle_days": 60,
+    "ref_count": 0,
+    "legal_hold": true
+  }
+]

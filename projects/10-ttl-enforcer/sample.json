@@ -1,0 +1,19 @@
+[
+  {
+    "id": "ttl-enforcer-candidate",
+    "type": "generic",
+    "ttl_expired": true,
+    "env": "dev"
+  },
+  {
+    "id": "ttl-enforcer-healthy",
+    "type": "generic"
+  },
+  {
+    "id": "ttl-enforcer-on-legal-hold",
+    "type": "generic",
+    "ttl_expired": true,
+    "env": "dev",
+    "legal_hold": true
+  }
+]

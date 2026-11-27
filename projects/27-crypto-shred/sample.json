@@ -1,0 +1,19 @@
+[
+  {
+    "id": "crypto-shred-candidate",
+    "type": "generic",
+    "data_class": "restricted",
+    "retention_expired": true
+  },
+  {
+    "id": "crypto-shred-healthy",
+    "type": "generic"
+  },
+  {
+    "id": "crypto-shred-on-legal-hold",
+    "type": "generic",
+    "data_class": "restricted",
+    "retention_expired": true,
+    "legal_hold": true
+  }
+]

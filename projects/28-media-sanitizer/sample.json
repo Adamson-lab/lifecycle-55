@@ -1,0 +1,19 @@
+[
+  {
+    "id": "media-sanitizer-candidate",
+    "type": "disk",
+    "retired": true,
+    "sanitized": false
+  },
+  {
+    "id": "media-sanitizer-healthy",
+    "type": "disk"
+  },
+  {
+    "id": "media-sanitizer-on-legal-hold",
+    "type": "disk",
+    "retired": true,
+    "sanitized": false,
+    "legal_hold": true
+  }
+]

@@ -1,0 +1,19 @@
+[
+  {
+    "id": "offboard-sweep-candidate",
+    "type": "generic",
+    "owner_active": false,
+    "age_days": 7
+  },
+  {
+    "id": "offboard-sweep-healthy",
+    "type": "generic"
+  },
+  {
+    "id": "offboard-sweep-on-legal-hold",
+    "type": "generic",
+    "owner_active": false,
+    "age_days": 7,
+    "legal_hold": true
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "ip-hoarder-candidate",
+    "type": "ip",
+    "attached": false
+  },
+  {
+    "id": "ip-hoarder-healthy",
+    "type": "ip"
+  },
+  {
+    "id": "ip-hoarder-on-legal-hold",
+    "type": "ip",
+    "attached": false,
+    "legal_hold": true
+  }
+]

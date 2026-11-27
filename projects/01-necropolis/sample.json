@@ -1,0 +1,19 @@
+[
+  {
+    "id": "necropolis-candidate",
+    "type": "generic",
+    "idle_days": 60,
+    "owner_active": false
+  },
+  {
+    "id": "necropolis-healthy",
+    "type": "generic"
+  },
+  {
+    "id": "necropolis-on-legal-hold",
+    "type": "generic",
+    "idle_days": 60,
+    "owner_active": false,
+    "legal_hold": true
+  }
+]

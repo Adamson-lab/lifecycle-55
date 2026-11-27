@@ -1,0 +1,19 @@
+[
+  {
+    "id": "snapshot-sprawl-candidate",
+    "type": "snapshot",
+    "source_exists": false,
+    "age_days": 90
+  },
+  {
+    "id": "snapshot-sprawl-healthy",
+    "type": "snapshot"
+  },
+  {
+    "id": "snapshot-sprawl-on-legal-hold",
+    "type": "snapshot",
+    "source_exists": false,
+    "age_days": 90,
+    "legal_hold": true
+  }
+]

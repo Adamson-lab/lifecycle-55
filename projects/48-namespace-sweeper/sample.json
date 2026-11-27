@@ -1,0 +1,19 @@
+[
+  {
+    "id": "namespace-sweeper-candidate",
+    "type": "namespace",
+    "idle_days": 45,
+    "env": "staging"
+  },
+  {
+    "id": "namespace-sweeper-healthy",
+    "type": "namespace"
+  },
+  {
+    "id": "namespace-sweeper-on-legal-hold",
+    "type": "namespace",
+    "idle_days": 45,
+    "env": "staging",
+    "legal_hold": true
+  }
+]

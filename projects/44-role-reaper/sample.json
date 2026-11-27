@@ -1,0 +1,17 @@
+[
+  {
+    "id": "role-reaper-candidate",
+    "type": "iam_role",
+    "idle_days": 90
+  },
+  {
+    "id": "role-reaper-healthy",
+    "type": "iam_role"
+  },
+  {
+    "id": "role-reaper-on-legal-hold",
+    "type": "iam_role",
+    "idle_days": 90,
+    "legal_hold": true
+  }
+]

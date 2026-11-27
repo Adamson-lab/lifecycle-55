@@ -1,0 +1,19 @@
+[
+  {
+    "id": "quarantine-lane-candidate",
+    "type": "generic",
+    "public": true,
+    "idle_days": 30
+  },
+  {
+    "id": "quarantine-lane-healthy",
+    "type": "generic"
+  },
+  {
+    "id": "quarantine-lane-on-legal-hold",
+    "type": "generic",
+    "public": true,
+    "idle_days": 30,
+    "legal_hold": true
+  }
+]

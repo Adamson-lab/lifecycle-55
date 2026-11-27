@@ -1,0 +1,17 @@
+[
+  {
+    "id": "secret-expirer-candidate",
+    "type": "secret",
+    "rotated_days": 365
+  },
+  {
+    "id": "secret-expirer-healthy",
+    "type": "secret"
+  },
+  {
+    "id": "secret-expirer-on-legal-hold",
+    "type": "secret",
+    "rotated_days": 365,
+    "legal_hold": true
+  }
+]

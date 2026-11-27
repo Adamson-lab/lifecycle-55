@@ -1,0 +1,17 @@
+[
+  {
+    "id": "owner-heartbeat-candidate",
+    "type": "generic",
+    "attestation_days": 90
+  },
+  {
+    "id": "owner-heartbeat-healthy",
+    "type": "generic"
+  },
+  {
+    "id": "owner-heartbeat-on-legal-hold",
+    "type": "generic",
+    "attestation_days": 90,
+    "legal_hold": true
+  }
+]

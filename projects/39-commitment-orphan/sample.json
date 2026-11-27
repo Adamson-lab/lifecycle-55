@@ -1,0 +1,17 @@
+[
+  {
+    "id": "commitment-orphan-candidate",
+    "type": "commitment",
+    "utilization": 30
+  },
+  {
+    "id": "commitment-orphan-healthy",
+    "type": "commitment"
+  },
+  {
+    "id": "commitment-orphan-on-legal-hold",
+    "type": "commitment",
+    "utilization": 30,
+    "legal_hold": true
+  }
+]

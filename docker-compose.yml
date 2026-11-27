@@ -1,0 +1,11 @@
+services:
+  lifecycled:
+    build: .
+    ports: ["8080:8080"]
+    volumes: ["lcdata:/data"]
+    environment:
+      LIFECYCLE_TOKENS: "${ADMIN_TOKEN:?set ADMIN_TOKEN}=admin:ops,${APPROVER1_TOKEN:?set}=approver:alice,${APPROVER2_TOKEN:?set}=approver:bola"
+      LIFECYCLE_EXECUTOR: dryrun        # webhook when ready
+      LIFECYCLE_ARMED: "0"              # "1" allows irreversible steps (needs webhook executor)
+      LIFECYCLE_SOURCES: ""             # file:/data/inventory.json,https://cmdb.internal/resources
+volumes: { lcdata: {} }

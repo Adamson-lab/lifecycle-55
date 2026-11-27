@@ -1,0 +1,19 @@
+[
+  {
+    "id": "image-prune-candidate",
+    "type": "image",
+    "age_days": 180,
+    "ref_count": 0
+  },
+  {
+    "id": "image-prune-healthy",
+    "type": "image"
+  },
+  {
+    "id": "image-prune-on-legal-hold",
+    "type": "image",
+    "age_days": 180,
+    "ref_count": 0,
+    "legal_hold": true
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "dangling-takeover-candidate",
+    "type": "dns_record",
+    "target_exists": false
+  },
+  {
+    "id": "dangling-takeover-healthy",
+    "type": "dns_record"
+  },
+  {
+    "id": "dangling-takeover-on-legal-hold",
+    "type": "dns_record",
+    "target_exists": false,
+    "legal_hold": true
+  }
+]

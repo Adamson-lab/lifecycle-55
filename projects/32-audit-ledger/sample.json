@@ -1,0 +1,19 @@
+[
+  {
+    "id": "audit-ledger-candidate",
+    "type": "generic",
+    "in_iac": false,
+    "env": "prod"
+  },
+  {
+    "id": "audit-ledger-healthy",
+    "type": "generic"
+  },
+  {
+    "id": "audit-ledger-on-legal-hold",
+    "type": "generic",
+    "in_iac": false,
+    "env": "prod",
+    "legal_hold": true
+  }
+]

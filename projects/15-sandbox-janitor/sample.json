@@ -1,0 +1,19 @@
+[
+  {
+    "id": "sandbox-janitor-candidate",
+    "type": "generic",
+    "env": "sandbox",
+    "age_days": 14
+  },
+  {
+    "id": "sandbox-janitor-healthy",
+    "type": "generic"
+  },
+  {
+    "id": "sandbox-janitor-on-legal-hold",
+    "type": "generic",
+    "env": "sandbox",
+    "age_days": 14,
+    "legal_hold": true
+  }
+]

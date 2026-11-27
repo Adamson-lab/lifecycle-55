@@ -1,0 +1,19 @@
+[
+  {
+    "id": "ghost-census-candidate",
+    "type": "generic",
+    "in_iac": false,
+    "age_days": 30
+  },
+  {
+    "id": "ghost-census-healthy",
+    "type": "generic"
+  },
+  {
+    "id": "ghost-census-on-legal-hold",
+    "type": "generic",
+    "in_iac": false,
+    "age_days": 30,
+    "legal_hold": true
+  }
+]

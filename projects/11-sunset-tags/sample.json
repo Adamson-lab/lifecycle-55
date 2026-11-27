@@ -1,0 +1,19 @@
+[
+  {
+    "id": "sunset-tags-candidate",
+    "type": "generic",
+    "has_owner_tag": false,
+    "age_days": 14
+  },
+  {
+    "id": "sunset-tags-healthy",
+    "type": "generic"
+  },
+  {
+    "id": "sunset-tags-on-legal-hold",
+    "type": "generic",
+    "has_owner_tag": false,
+    "age_days": 14,
+    "legal_hold": true
+  }
+]

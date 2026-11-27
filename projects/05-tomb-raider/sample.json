@@ -1,0 +1,19 @@
+[
+  {
+    "id": "tomb-raider-candidate",
+    "type": "generic",
+    "region_monitored": false,
+    "idle_days": 30
+  },
+  {
+    "id": "tomb-raider-healthy",
+    "type": "generic"
+  },
+  {
+    "id": "tomb-raider-on-legal-hold",
+    "type": "generic",
+    "region_monitored": false,
+    "idle_days": 30,
+    "legal_hold": true
+  }
+]

@@ -1,0 +1,19 @@
+[
+  {
+    "id": "shadow-ledger-candidate",
+    "type": "generic",
+    "has_owner_tag": false,
+    "cost_month": 500
+  },
+  {
+    "id": "shadow-ledger-healthy",
+    "type": "generic"
+  },
+  {
+    "id": "shadow-ledger-on-legal-hold",
+    "type": "generic",
+    "has_owner_tag": false,
+    "cost_month": 500,
+    "legal_hold": true
+  }
+]

@@ -1,0 +1,19 @@
+[
+  {
+    "id": "privacy-eraser-candidate",
+    "type": "generic",
+    "data_class": "personal",
+    "retention_expired": true
+  },
+  {
+    "id": "privacy-eraser-healthy",
+    "type": "generic"
+  },
+  {
+    "id": "privacy-eraser-on-legal-hold",
+    "type": "generic",
+    "data_class": "personal",
+    "retention_expired": true,
+    "legal_hold": true
+  }
+]

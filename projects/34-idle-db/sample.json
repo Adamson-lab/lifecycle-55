@@ -1,0 +1,17 @@
+[
+  {
+    "id": "idle-db-candidate",
+    "type": "database",
+    "connections_30d": 0
+  },
+  {
+    "id": "idle-db-healthy",
+    "type": "database"
+  },
+  {
+    "id": "idle-db-on-legal-hold",
+    "type": "database",
+    "connections_30d": 0,
+    "legal_hold": true
+  }
+]

@@ -1,0 +1,19 @@
+[
+  {
+    "id": "bucket-bones-candidate",
+    "type": "bucket",
+    "idle_days": 180,
+    "data_class": "archive"
+  },
+  {
+    "id": "bucket-bones-healthy",
+    "type": "bucket"
+  },
+  {
+    "id": "bucket-bones-on-legal-hold",
+    "type": "bucket",
+    "idle_days": 180,
+    "data_class": "archive",
+    "legal_hold": true
+  }
+]

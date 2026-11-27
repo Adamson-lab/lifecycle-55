@@ -1,0 +1,19 @@
+[
+  {
+    "id": "change-ticket-bot-candidate",
+    "type": "generic",
+    "age_days": 365,
+    "idle_days": 180
+  },
+  {
+    "id": "change-ticket-bot-healthy",
+    "type": "generic"
+  },
+  {
+    "id": "change-ticket-bot-on-legal-hold",
+    "type": "generic",
+    "age_days": 365,
+    "idle_days": 180,
+    "legal_hold": true
+  }
+]

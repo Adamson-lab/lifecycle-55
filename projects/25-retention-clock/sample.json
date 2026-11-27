@@ -1,0 +1,17 @@
+[
+  {
+    "id": "retention-clock-candidate",
+    "type": "generic",
+    "retention_expired": true
+  },
+  {
+    "id": "retention-clock-healthy",
+    "type": "generic"
+  },
+  {
+    "id": "retention-clock-on-legal-hold",
+    "type": "generic",
+    "retention_expired": true,
+    "legal_hold": true
+  }
+]

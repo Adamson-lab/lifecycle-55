@@ -1,0 +1,19 @@
+[
+  {
+    "id": "lease-manager-candidate",
+    "type": "generic",
+    "ttl_expired": true,
+    "lease_renewed": false
+  },
+  {
+    "id": "lease-manager-healthy",
+    "type": "generic"
+  },
+  {
+    "id": "lease-manager-on-legal-hold",
+    "type": "generic",
+    "ttl_expired": true,
+    "lease_renewed": false,
+    "legal_hold": true
+  }
+]

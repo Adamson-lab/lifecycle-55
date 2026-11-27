@@ -1,0 +1,17 @@
+[
+  {
+    "id": "lb-ghost-candidate",
+    "type": "load_balancer",
+    "req_30d": 0
+  },
+  {
+    "id": "lb-ghost-healthy",
+    "type": "load_balancer"
+  },
+  {
+    "id": "lb-ghost-on-legal-hold",
+    "type": "load_balancer",
+    "req_30d": 0,
+    "legal_hold": true
+  }
+]

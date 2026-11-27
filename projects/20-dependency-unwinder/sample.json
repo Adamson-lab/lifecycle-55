@@ -1,0 +1,19 @@
+[
+  {
+    "id": "dependency-unwinder-candidate",
+    "type": "generic",
+    "ref_count": 1,
+    "idle_days": 90
+  },
+  {
+    "id": "dependency-unwinder-healthy",
+    "type": "generic"
+  },
+  {
+    "id": "dependency-unwinder-on-legal-hold",
+    "type": "generic",
+    "ref_count": 1,
+    "idle_days": 90,
+    "legal_hold": true
+  }
+]

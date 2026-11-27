@@ -1,0 +1,17 @@
+[
+  {
+    "id": "vendor-offboarding-candidate",
+    "type": "vendor_access",
+    "contract_active": false
+  },
+  {
+    "id": "vendor-offboarding-healthy",
+    "type": "vendor_access"
+  },
+  {
+    "id": "vendor-offboarding-on-legal-hold",
+    "type": "vendor_access",
+    "contract_active": false,
+    "legal_hold": true
+  }
+]
